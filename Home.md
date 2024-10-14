@@ -10,8 +10,8 @@
 - Harmannat Kaur / harmanna / mannatkaur123 
 
 ## Meetings:
+- [Meetings Recap](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/Meetings-Recap)
 - [Meeting Sample](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/Meeting-Goals-Samples)
-- [Meeting Recap](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/Meetings-Recap)
 
 ## Project Part 2 Deliverables:
  - [Product Backlog](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/Product-Backlog)
