@@ -1,4 +1,3 @@
-# Welcome to the MohgggDraw wiki!
 ## Project Problem Description:
  - [Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 ## Team Members:
