@@ -1,5 +1,5 @@
 
-## Meeting n: [Date]
+## Meeting n: [Date][Location]
 ### Main Goals:
 1. Need to do something
 2. Discuss about what
