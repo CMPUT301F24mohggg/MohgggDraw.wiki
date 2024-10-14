@@ -9,6 +9,9 @@
 - Mehmood Ahmad / mehmood3 / MehmoodAhmad21
 - Harmannat Kaur / harmanna / mannatkaur123 
 
+## Meetings:
+- 
+
 ## Project Part 2 Deliverables:
  - [Product Backlog](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/Product-Backlog)
  - [UI Mockup](https://github.com/CMPUT301F24mohggg/MohgggDraw/wiki/UI-Mockup) 
