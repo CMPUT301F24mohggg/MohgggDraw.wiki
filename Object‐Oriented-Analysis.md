@@ -7,4 +7,9 @@ _Tables/Cards here_
 
 ![image](https://github.com/user-attachments/assets/a0eac13a-dce3-46ed-b8d2-51524798ee07)
 
+![image](https://github.com/user-attachments/assets/0df78b66-298d-4ba2-ba15-68a891f9b82c)
+
+![image](https://github.com/user-attachments/assets/b2f263fe-de69-4c1a-9677-ad358fe25916)
+
+
 
