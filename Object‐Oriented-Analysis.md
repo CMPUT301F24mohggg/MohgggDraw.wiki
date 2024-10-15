@@ -28,7 +28,6 @@ _Tables/Cards here_
 ![image](https://github.com/user-attachments/assets/4d192613-6d6b-4442-b41c-543baad9b6fa)
 
 ![image](https://github.com/user-attachments/assets/9f5064c8-1d59-41aa-ad21-6d609e3c5e2a)
-![image](https://github.com/user-attachments/assets/50bdadda-0658-4254-aa99-05588086644a)
 
 ![image](https://github.com/user-attachments/assets/1237cce0-6177-46d2-96b4-d278dd5bc074)
 
