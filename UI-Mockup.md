@@ -7,7 +7,7 @@
 
 ![image](https://github.com/user-attachments/assets/4290f315-aca8-41f4-a161-b821e247728c)
 
-![image](https://github.com/user-attachments/assets/d0d68dfc-9b05-4f33-9e91-3eea4c693fee)
+![image](https://github.com/user-attachments/assets/46e8be56-0d2f-40e8-8855-f92cafa51fa0)
 
 ![image](https://github.com/user-attachments/assets/2b73ca3e-e348-4f85-a0fd-682b90a4d25e)
 
