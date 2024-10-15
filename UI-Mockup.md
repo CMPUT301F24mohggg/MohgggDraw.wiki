@@ -14,6 +14,8 @@
 
 ![image](https://github.com/user-attachments/assets/11524e3e-a905-4bd5-9036-8dff4da46352)
 
+<h>Entrant View</h><br>
+
 ![image](https://github.com/user-attachments/assets/a1a47457-a1a1-4162-b36d-8b4ee4ee2e3f)
 
 ![image](https://github.com/user-attachments/assets/fa69b275-6eae-4912-a210-135ffb423037)
