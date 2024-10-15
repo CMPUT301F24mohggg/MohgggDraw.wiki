@@ -5,6 +5,8 @@
 
 ![image](https://github.com/user-attachments/assets/3f55838a-da10-4b79-af69-e018a029881e)
 
+<h>Organizer View</h><br>
+
 ![image](https://github.com/user-attachments/assets/4290f315-aca8-41f4-a161-b821e247728c)
 
 ![image](https://github.com/user-attachments/assets/46e8be56-0d2f-40e8-8855-f92cafa51fa0)
