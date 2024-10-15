@@ -10,8 +10,6 @@
 
 ![image](https://github.com/user-attachments/assets/46e8be56-0d2f-40e8-8855-f92cafa51fa0)
 
-![image](https://github.com/user-attachments/assets/2b73ca3e-e348-4f85-a0fd-682b90a4d25e)
-
 ![image](https://github.com/user-attachments/assets/fd9ab74d-5f9d-4a95-a5b8-d58739965498)
 
 ![image](https://github.com/user-attachments/assets/11524e3e-a905-4bd5-9036-8dff4da46352)
