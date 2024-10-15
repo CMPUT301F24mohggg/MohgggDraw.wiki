@@ -82,6 +82,7 @@
 </table>
 
 <table>
+<h>Organizer Viewpage</h>
   <tr>
     <td style="text-align: center;">
       <img src="https://github.com/user-attachments/assets/d475d791-b32e-416a-9c92-79e474722ad3" alt="Perms" width="200px">
