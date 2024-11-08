@@ -107,7 +107,7 @@ Certainly, here is the continuation in the requested format:
 5. **Testing and Release**: Perform 1 UI test per user story, complete UI testing, and prepare for an app release to deliver a polished, reliable product.
 
 ### Takeaway:
-This iteration will primarily focus on refining user experience, improving app navigation, and ensuring all features are thoroughly documented and tested. By updating the user stories, the team will achieve greater alignment with user needs, and rigorous testing will support a stable, release-ready application.
+This iteration will primarily focus on refining user experience, improving app navigation, and ensuring all features are thoroughly documented and tested. By updating the user stories, we will achieve greater alignment with user needs, and rigorous testing will support a stable, release-ready application.
 
 ### Work Assigned:
 
