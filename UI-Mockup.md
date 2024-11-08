@@ -1,14 +1,16 @@
 <h>Ui Mockups</h> <br>
 
-![Frame 15](https://github.com/user-attachments/assets/2561a877-1b41-471d-baf2-1385caade217)<br>
 
-![Frame 16](https://github.com/user-attachments/assets/8755bb74-d51c-425b-94cd-30ee69c9e604)<br>
-
-
-![Frame 17](https://github.com/user-attachments/assets/30c38021-8cf0-45c5-ad13-284683f92dbf)<br>
+![Frame 19](https://github.com/user-attachments/assets/a5386d8e-711a-4d25-a32f-3b0ac1486edd)<br>
 
 
-![Frame 18](https://github.com/user-attachments/assets/6e0ab541-f927-43a0-afd8-8baf6e5cb98a)<br>
+![Frame 12](https://github.com/user-attachments/assets/3398c88b-70ba-4596-8ce6-ac9a67ffc728)<br>
+
+![Frame 13](https://github.com/user-attachments/assets/fb28bb2f-b5c1-493a-951f-dcf71c636717)<br>
+
+
+![Frame 14](https://github.com/user-attachments/assets/ce32a59d-ce5d-4527-a344-eb2a27fad192)<br>
+
 
 <h> Storyboard Sequences </h> <br>
 
