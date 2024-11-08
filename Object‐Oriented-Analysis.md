@@ -1,3 +1,8 @@
+## UML diagram
+_image here_
+
+***
+
 ## CRC Cards:
 _Tables/Cards here_
 
@@ -30,6 +35,7 @@ _Tables/Cards here_
 ![image](https://github.com/user-attachments/assets/9f5064c8-1d59-41aa-ad21-6d609e3c5e2a)
 
 ![image](https://github.com/user-attachments/assets/1237cce0-6177-46d2-96b4-d278dd5bc074)
+
 
 
 
