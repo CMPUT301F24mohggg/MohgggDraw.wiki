@@ -152,3 +152,74 @@ This iteration will primarily focus on refining user experience, improving app n
   
 #### Admin User Stories:
 - **Event and Profile Management** (US 03.01.01 - US 03.07.01)
+
+
+***
+
+### Meeting 7: [Discord]
+
+**Main Goals:**
+- Mention the deadline for project milestones.
+- Establish a buddy system to pair up team members.
+
+**Gameplan:**
+- Ensure each member completes 2 tickets by the end of this week.
+- Finish the functionality by Friday, 29th November.
+- Double-check the UML diagram with the TA later.
+
+**Takeaways:**
+- Agreed to complete tickets and verify UML with the TA.
+- Set the goal for project functionality completion by the end of November.
+
+**Improvement needed:**
+- Review UI updates for clarity.
+- Ensure the backend and database are properly integrated.
+
+**Works Assigned:**
+
+**Emasuda and Mehmood3:**
+- Both have midterms on either Tuesday or Thursday.
+- Plan to work on map-related tickets and need to contact Yash to add user location data to the database.
+- Work on a total of 8 tickets; Masuda is focusing on backend work, while Zoro is focusing on UI.
+- Tickets assigned:
+  - US 02.02.02: Map view for entrants' locations.
+  - US 02.05.02: Sampling attendees for event registration.
+  - US 02.05.03: Drawing replacement applicants.
+  - US 02.06.01: Viewing a list of chosen entrants invited to apply.
+  - US 02.06.02: Viewing a list of canceled entrants.
+  - US 02.06.03: Final list of enrolled entrants.
+  - US 02.06.04: Canceling entrants who did not sign up.
+  - US 03.01.01: Removing events (admin task).
+  - US 03.04.01: Browsing events (admin task).
+
+**Ydadiala:**
+- Tasked with adding user location when creating new user entries and confirmed this with Masuda.
+- Needs 2-3 days to understand the code fully, then consult Mannat and Justin for UI guidance.
+- Responsible for explaining how the sign-up homepage/bottom navigation bar adapts to different user types.
+- Mainly working on the admin page.
+- Tickets assigned:
+  - US 03.01.01: Removing events.
+  - US 03.02.01: Removing profiles.
+  - US 03.03.01: Removing images.
+  - US 03.03.02: Removing hashed QR code data.
+  - US 03.04.01: Browsing events.
+  - US 03.05.01: Browsing profiles.
+  - US 03.06.01: Browsing images.
+  - US 03.07.01: Removing facilities violating app policy.
+
+**Harmanna:**
+- Assist Yash with UI development.
+Later, help redo UML and CRC cards.
+
+**Jschen:**
+- Complete previous tickets, which need verification by Ford. The goal is to finish by Thursday.
+- Collaborate with Yash and Mannat after current tickets are completed.
+
+**Qdinh:**
+- Continue working on notification tickets.
+- Redo the UI for notifications display.
+- Tickets assigned:
+  - US 02.07.02: Sending notifications to selected entrants.
+  - US 02.07.01: Sending notifications to waiting list entrants.
+  - US 02.05.01: Notifying chosen entrants.
+  - US 02.07.03: Sending notifications to canceled entrants.
