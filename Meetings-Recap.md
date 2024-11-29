@@ -223,3 +223,33 @@ Later, help redo UML and CRC cards.
   - US 02.07.01: Sending notifications to waiting list entrants.
   - US 02.05.01: Notifying chosen entrants.
   - US 02.07.03: Sending notifications to canceled entrants.
+
+***
+### Meeting #6
+### Main Goals:
+- Ensure all tickets are completed by Sunday morning.  
+- Redesign the notification item:  
+  - Remove the picture and replace it with the message, making it clearer.  
+  - Allocate around half of the picture height to the message.  
+  - Focus more on the event message.  
+  - Indicate at the top that the user has joined the event.  
+  - Redo the null condition handling.  
+- Add event end time during event creation.  
+- Redo the main activity to properly display the home fragment.  
+- Prepare thoroughly for next week's demo:  
+  - Arrive on time (4:30 PM).  
+  - Include as many story points as possible.  
+  - Decide responsibilities for demo tasks.  
+  - Set up three emulators for three views.  
+  - Prepare a backup demo in case the app fails.  
+  - Be ready for Q&A.  
+
+### Takeaways: 
+- Agreement to focus on improving the clarity and layout of notifications.  
+- Consensus on the importance of comprehensive preparation for the demo.  
+
+### Improvements Needed: 
+- UI enhancements, especially for notification clarity and layout.  
+- Follow coding conventions for handling null conditions and branch cleanup.  
+- Ensure all documents are updated, and feedback from Project 3 is addressed.  
+- Add at least one test case per user story for better testing coverage.  
