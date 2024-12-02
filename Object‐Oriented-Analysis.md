@@ -1,5 +1,5 @@
 ## UML diagram
-![CMPUT 301 Proj Mohggg UML-2](https://github.com/user-attachments/assets/cf319982-f4ab-4e50-a607-cf353973515a)
+![image](https://github.com/user-attachments/assets/adf5fe9f-9589-4165-ba8d-a5089521e8b9)
 
 
 ***
